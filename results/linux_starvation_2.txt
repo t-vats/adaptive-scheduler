@@ -1,0 +1,7 @@
+Completed tasks: 2978
+Average latency (ms): 0.07274145914380525
+Median latency (ms): 0.06119500380009413
+P95 latency (ms): 0.07802900858223438
+P99 latency (ms): 0.14648700947873294
+Maximum latency (ms): 3.010441994993016
+Delays above 100 ms: 0

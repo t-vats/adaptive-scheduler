@@ -1,0 +1,9 @@
+adaptive_fifo
+Completed tasks: 745
+Average latency (ms): 30.280705348794793
+Median latency (ms): 31.247572982683778
+P95 latency (ms): 32.019822023576126
+P99 latency (ms): 32.048572009662166
+Maximum latency (ms): 41.99797500972636
+Delays above 100 ms: 0
+adaptive_fifo

@@ -1,0 +1,32 @@
+# Compiled files
+*.o
+/src/loader
+/src/adaptive_loader
+
+# Backup files
+*.bak
+*.before-fix
+*_backup.c
+
+# Reference repository
+/scx-reference/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+#Temporary Files
+*.tmp
+*.swp
+.DS_Store
+
+# Credentials
+.env
+
+# Additional Backups and debug logs
+*.backup
+*_backup.bpf.c
+/src/test.log
+/src/test2.log
+/results/graph.zip
+
