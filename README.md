@@ -4,7 +4,6 @@ A Linux kernel scheduling project that implements a batch-oriented FIFO schedule
 
 **Author:** Tarang Vats  
 **University:** Stony Brook University  
-**Course:** CSE 506 — Operating Systems
 
 ## Project Overview
 
